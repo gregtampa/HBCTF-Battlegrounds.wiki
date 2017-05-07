@@ -1,5 +1,4 @@
 ## Table of Contents
-[What is ## Table of Contents
 [What is HBCTF-Battlegrounds?](#what-is-HBCTF-Battlegrounds)  
 [What problem does HBCTF-Battlegrounds solve?](#what-problem-does-HBCTF-Battlegrounds-solve)  
 [How does HBCTF-Battlegrounds work?](#how-does-HBCTF-Battlegrounds-work)  
