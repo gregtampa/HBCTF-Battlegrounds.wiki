@@ -1,11 +1,11 @@
 ## What is a CTF?
 A CTF (Capture-The-Flag) is a competition that involves a variety of different computer skills. The problems are divided into several types of categories such as:
 
-* [Reconnaissance](#Reconnaissance)  
-* [Cryptography](#Cryptography)  
-* [Web Exploitation](#Web-Exploitation)  
-* [Reverse Engineering](#Reverse-Engineering)  
-* [Programming](#Programming)  
+* [Reconnaissance](#reconnaissance)  
+* [Cryptography](#cryptography)  
+* [Web Exploitation](#web-exploitation)  
+* [Reverse Engineering](#reverse-engineering)  
+* [Programming](#programming)  
 * [Other](#Other)  
   
 
