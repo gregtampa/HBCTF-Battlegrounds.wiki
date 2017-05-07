@@ -28,4 +28,5 @@ Welcome to the HBCTF-Battlegrounds wiki!
 
 
 ## Additional reading 
+[What is a CTF?](https://github.com/gregtampa/HBCTF-Battlegrounds/wiki/What-is-a-CTF)  
 [HBCTF-Battlegrounds glossary](https://github.com/gregtampa/HBCTF-Battlegrounds/wiki/HBCTF-Battlegrounds-glossary)
